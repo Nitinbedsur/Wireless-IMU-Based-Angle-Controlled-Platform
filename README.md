@@ -1,3 +1,4 @@
+![Wireless IMU-Based Angle-Controlled Platform](wireless-imu-project-banner.png)
 
 # Wireless IMU-Based Angle-Controlled Platform
 

@@ -1,5 +1,3 @@
-![Wireless IMU-Based Angle-Controlled Platform](wireless-imu-project-banner.png)
-
 # Wireless IMU-Based Angle-Controlled Platform
 
 A wireless handheld-controlled tilt platform using ESP32, MPU6050, Arduino Mega and servo-based feedback control.
